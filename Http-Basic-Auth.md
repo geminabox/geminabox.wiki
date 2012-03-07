@@ -25,7 +25,7 @@ Geminabox.helpers do
   def protected!
     unless authorized?
       response['WWW-Authenticate'] = %(Basic realm="Geminabox")
-      throw(:halt, [401, "Not authorized\n"])
+      halt 401, "No pushing without auth.\n"
     end
   end
 
