@@ -13,7 +13,7 @@ end
 run Geminabox
 ```
 
-If you only want to protect uploads you can use this solution.
+If you only want to protect uploads and deletions you can use this solution.
 
 ``` ruby
 require "rubygems"
@@ -25,7 +25,7 @@ Geminabox.helpers do
   def protected!
     unless authorized?
       response['WWW-Authenticate'] = %(Basic realm="Geminabox")
-      halt 401, "No pushing without auth.\n"
+      halt 401, "No pushing or deleting without auth.\n"
     end
   end
 
@@ -37,6 +37,10 @@ end
 
 Geminabox.before '/upload' do
   protected!
+end
+
+Geminabox.before do
+  protected! if request.delete?
 end
 
 run Geminabox
