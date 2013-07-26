@@ -14,7 +14,7 @@ def self.secure_compare(a, b)
 use Rack::Auth::Basic, "Restricted Area" do |username, password|
   # Lookup user in db
   client = Mysql2::Client.new(:host => "localhost", :username => "*DB USERNAME*", :password => "*DB PASSWORD*, :database => "*DATA BASE NAME*")
-  pepper = ""
+  pepper = "*PEPPER*"
   escaped = client.escape(username)
   valid = false
   results = client.query("SELECT * FROM users WHERE email='#{escaped}' LIMIT 1").each(:symbolize_keys => true) do |row|
