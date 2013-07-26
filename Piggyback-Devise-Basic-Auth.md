@@ -8,7 +8,7 @@ In the Gemfile or geminabox.gemspec add
 ```
 
 
-
+You should then be able to just slap this into geminabox.rb
 ```ruby
 
 def self.secure_compare(a, b)
@@ -40,7 +40,5 @@ end
 This works great when you have an internal intranet app or a gitlab app that already uses devise.
 
 This basically just grants users access based on those credentials.
-
-You should be able to just slap this into geminabox.rb
 
 If you use a pepper from devise you should place that in the pepper = "" variable, this can be found in config/intializers/devise.rb
