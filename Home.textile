@@ -1,1 +1,3 @@
 [[Http Basic Auth]]
+
+[[Piggyback Devise Basic Auth]]
