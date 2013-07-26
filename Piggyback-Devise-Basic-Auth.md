@@ -1,5 +1,14 @@
 # Devise Compatible Database Lookup
 
+
+In the Gemfile or geminabox.gemspec add
+```
+  s.add_dependency('mysql2')
+  s.add_dependency('bcrypt-ruby')
+```
+
+
+
 ```ruby
 
 def self.secure_compare(a, b)
