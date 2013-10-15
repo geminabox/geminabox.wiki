@@ -43,5 +43,11 @@ Geminabox.before do
   protected! if request.delete?
 end
 
+Geminabox.before '/api/v1/gems' do
+  unless env['HTTP_AUTHORIZATION'] == 'API_KEY'
+    halt 401, "Access Denied. Api_key invalid or missing.\n"
+  end
+end
+
 run Geminabox
 ```
