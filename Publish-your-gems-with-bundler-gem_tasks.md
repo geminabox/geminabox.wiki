@@ -9,6 +9,10 @@ require "bundler/gem_tasks"
 
 module Bundler
   class GemHelper
+    unless instance_methods.include?(:rubygem_push)
+      raise NoMethodError, "Monkey patching Bundler::GemHelper#rubygem_push failed: did the Bundler API change???"
+    end
+
     def rubygem_push(path)
       print "Username: "
       username = STDIN.gets.chomp
