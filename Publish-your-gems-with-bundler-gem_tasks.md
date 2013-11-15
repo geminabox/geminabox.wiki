@@ -9,7 +9,7 @@ require "bundler/gem_tasks"
 
 module Bundler
   class GemHelper
-    unless instance_methods.include?(:rubygem_push)
+    unless method_defined?(:rubygem_push)
       raise NoMethodError, "Monkey patching Bundler::GemHelper#rubygem_push failed: did the Bundler API change???"
     end
 
