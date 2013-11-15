@@ -2,7 +2,7 @@ Since version 0.10, Geminabox supports the standard gemcutter push API and with 
 
 With using the gemcutter push API, our gems do not have any dependencies to geminabox.
 
-Notice: Removing the monkey patch publishes your gems to rubygems.org, same happens, when bundler changes its code.
+Notice: Removing the monkey patch publishes your gems to rubygems.org, same happens, when bundler code changes make the patch a dead end.
 
 ```ruby
 require "bundler/gem_tasks"
