@@ -21,7 +21,7 @@ require "geminabox"
 
 Geminabox.data = "/var/geminabox-data" # ... or wherever
 
-Geminabox.helpers do
+Geminabox::Server.helpers do
   def protected!
     unless authorized?
       response['WWW-Authenticate'] = %(Basic realm="Geminabox")
@@ -35,19 +35,19 @@ Geminabox.helpers do
   end
 end
 
-Geminabox.before '/upload' do
+Geminabox::Server.before '/upload' do
   protected!
 end
 
-Geminabox.before do
+Geminabox::Server.before do
   protected! if request.delete?
 end
 
-Geminabox.before '/api/v1/gems' do
+Geminabox::Server.before '/api/v1/gems' do
   unless env['HTTP_AUTHORIZATION'] == 'API_KEY'
     halt 401, "Access Denied. Api_key invalid or missing.\n"
   end
 end
 
-run Geminabox
+run Geminabox::Server
 ```
