@@ -10,7 +10,7 @@ use Rack::Auth::Basic, "GemInAbox" do |username, password|
   'your massively secure password' == password
 end
 
-run Geminabox
+run Geminabox::Server
 ```
 
 If you only want to protect uploads and deletions you can use this solution.
