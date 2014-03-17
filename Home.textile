@@ -1,5 +1,7 @@
 [[Http Basic Auth]]
 
+[[SSL with WEBrick]]
+
 [[Piggyback Devise Basic Auth]]
 
 [[Publish your gems with bundler/gem_tasks]]
