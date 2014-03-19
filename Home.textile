@@ -5,3 +5,5 @@
 [[Piggyback Devise Basic Auth]]
 
 [[Publish your gems with bundler/gem_tasks]]
+
+[[Alternative Styling]]
