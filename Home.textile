@@ -7,3 +7,5 @@
 [[Publish your gems with bundler/gem_tasks]]
 
 [[Alternative Styling]]
+
+[[Use with Docker]]
