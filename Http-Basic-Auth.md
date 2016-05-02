@@ -51,3 +51,28 @@ end
 
 run Geminabox::Server
 ```
+
+Using rack-auth-ldap gem to provide ldap auth:
+
+```
+require "rubygems"
+require "geminabox"
+require 'rack/auth/ldap'
+
+Geminabox.data = "/var/geminabox-data" # ... or wherever
+
+class Geminabox::Auth < Rack::Auth::Ldap
+  def call(env)
+    request = Rack::Request.new(env)
+    if request.path == '/upload' or request.post?
+      super           # perform auth
+    else
+      @app.call(env)  # skip auth
+    end
+  end
+end
+
+use Geminabox::Auth
+
+run Geminabox::Server
+```
