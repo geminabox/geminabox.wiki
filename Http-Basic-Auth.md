@@ -52,6 +52,8 @@ end
 run Geminabox::Server
 ```
 
+Using Basic Auth and role-based authorization, see: [https://gist.github.com/cmer/48e8c108d7c45139e0d993b65eb6f0f0](https://gist.github.com/cmer/48e8c108d7c45139e0d993b65eb6f0f0)
+
 Using rack-auth-ldap gem to provide ldap auth:
 
 ```
