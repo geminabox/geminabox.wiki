@@ -1,4 +1,4 @@
-If you would like to have the following features integrated with the gem in a box , then checkout this [repo](https://github.com/wshihadeh/ruby_gems) 
+If you would like to have the following features integrated with the gem in a box , then checkout this [repo](https://github.com/wshihadeh/ruby_gems) and this [page](https://medium.com/platform-engineering/hosting-a-private-gem-server-2288249caf77) for more info
 
 1. Protecting upload/delete web requests using ldap authentication.
 1. Generating API keys for the users.
