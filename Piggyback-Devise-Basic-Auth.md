@@ -22,7 +22,7 @@ def self.secure_compare(a, b)
 
 use Rack::Auth::Basic, "Restricted Area" do |username, password|
   # Lookup user in db
-  client = Mysql2::Client.new(:host => "localhost", :username => "*DB USERNAME*", :password => "*DB PASSWORD*, :database => "*DATA BASE NAME*")
+  client = Mysql2::Client.new(:host => "localhost", :username => "*DB USERNAME*", :password => "*DB PASSWORD*", :database => "*DATA BASE NAME*")
   pepper = "*PEPPER*"
   escaped = client.escape(username)
   valid = false
